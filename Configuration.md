@@ -7,6 +7,12 @@ This is the default configuration of the addon:
 #This file lets you define settings for SkRPGElementalAddon.
 #
 
+#This setting ensures that the elemental damage from your equipment is deducted from your initial damage if your enemy is resistant to that element. 
+#Setting the value to 'false' means no damage will be removed.
+remove-damage-if-weak: true
+
+
+
 #List of mobs with their weaknesses and strengths. Add as many as you want!
 #
 #HOW IT WORKS ?
@@ -53,6 +59,7 @@ mobs:
     #If an element of this type is detected on the player's equipment, the damage is canceled.
     immunities:
       - WATER
+
 ```
 
 # How it works
