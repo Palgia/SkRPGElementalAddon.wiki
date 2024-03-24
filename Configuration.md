@@ -72,6 +72,6 @@ Add these statistics to your equipment with the SkRPGItem addon.
 
 When you inflict damage on an enemy, your elemental damages are taken into account:  
 * If your equipment deals elemental damage to an enemy that is weak to that element, the damage will be added to the base damage.
-* But if you deal elemental damage to an enemy who is resistant to it, it will be deducted from the base damage you inflict.
+* But if you deal elemental damage to an enemy who is resistant to it, it will be deducted from the base damage you inflict. You can disable this with 'remove-damage-if-weak'.
 
 If an enemy has elemental immunity, the damage inflicted on them is completely nullified if your equipment deals that type of damage.
